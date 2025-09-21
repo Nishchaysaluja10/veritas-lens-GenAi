@@ -10,7 +10,7 @@ Veritas Lens is an AI-powered browser extension that acts as a 'credibility co-p
 
 ### **Live Demo Video**
 
-**[Link to your 3-minute YouTube/Google Drive video will go here]**
+**https://youtu.be/Nvdvnq59pCQ**
 
 ---
 
